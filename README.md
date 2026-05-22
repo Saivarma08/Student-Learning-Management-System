@@ -76,7 +76,7 @@ Key Firestore collections:
 
 ---
 
-## My contribution
+## My Contribution — Sai Varma Challagali
 
 As part of the four-person team, my primary contribution was the **product requirements specification** — the foundational document that defined what the system should do.
 
@@ -125,6 +125,11 @@ I also collaborated with the team on implementing core features including authen
 
 ## Team
 
-Four-person team — Sriram Chowdary Vundavalli, Nikhil Kommireddi, Baladitya Madaraboyna, Sri Durga Viswa Venkata Sai Varma Challagali.
+Four-person team project — University of North Texas (Spring 2025):
+
+- **Sai Varma Challagali** — [GitHub](https://github.com/Saivarma08) — Requirements Specification, Authentication, Role-based Dashboards, Chatbot Integration
+- **Sriram Chowdary Vundavalli** — [GitHub](https://github.com/sriramchow)
+- **Nikhil Kommireddi**
+- **Baladitya Madaraboyna**
 
 Each team member's individual contribution is documented in the product requirements specification (`docs/`).
